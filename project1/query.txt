@@ -1,0 +1,275 @@
+--warehouse creation
+CREATE WAREHOUSE ECOMMERCE_WH
+WITH WAREHOUSE_SIZE = 'XSMALL'
+AUTO_SUSPEND = 60
+AUTO_RESUME = TRUE;
+
+--database creation
+CREATE DATABASE ECOMMERCE_DB;
+
+--schema creation
+CREATE SCHEMA ECOMMERCE_SCHEMA;
+
+--show database
+USE DATABASE ECOMMERCE_DB;
+
+--show schema
+USE SCHEMA ECOMMERCE_SCHEMA;
+
+--csv file format
+CREATE OR REPLACE FILE FORMAT CSV_FORMAT
+TYPE = CSV
+FIELD_OPTIONALLY_ENCLOSED_BY='"'
+SKIP_HEADER = 1;
+
+--stage creation
+CREATE OR REPLACE STAGE ECOMMERCE_STAGE
+FILE_FORMAT = CSV_FORMAT;
+
+
+--Table creation for customer
+CREATE OR REPLACE TABLE CUSTOMERS (
+    customerId STRING,
+    customerName STRING,
+    city STRING,
+    email STRING
+);
+--Table creation for products
+CREATE OR REPLACE TABLE PRODUCTS (
+    productId STRING,
+    productName STRING,
+    category STRING,
+    price NUMBER,
+    stockQuantity NUMBER,
+    rating FLOAT
+);
+--Table creation for carts
+CREATE OR REPLACE TABLE CARTS (
+    cartId STRING,
+    customerId STRING,
+    createdAt DATE,
+    status STRING
+);
+--Table creation for orders
+CREATE OR REPLACE TABLE ORDERS (
+    orderId STRING,
+    customerId STRING,
+    orderAmount NUMBER,
+    orderDate DATE,
+    orderStatus STRING
+);
+--Table creation for payments
+CREATE OR REPLACE TABLE PAYMENTS (
+    paymentId STRING,
+    orderId STRING,
+    paymentAmount NUMBER,
+    paymentMethod STRING,
+    paymentStatus STRING
+);
+
+--copy data to table
+COPY INTO CUSTOMERS
+FROM @ECOMMERCE_STAGE/customers.csv
+FILE_FORMAT = (FORMAT_NAME = CSV_FORMAT);
+--copy data to table
+COPY INTO PRODUCTS
+FROM @ECOMMERCE_STAGE/products.csv
+FILE_FORMAT = (FORMAT_NAME = CSV_FORMAT);
+--copy data to table
+COPY INTO CARTS
+FROM @ECOMMERCE_STAGE/carts.csv
+FILE_FORMAT = (FORMAT_NAME = CSV_FORMAT);
+--copy data to table
+COPY INTO ORDERS
+FROM @ECOMMERCE_STAGE/orders.csv
+FILE_FORMAT = (FORMAT_NAME = CSV_FORMAT);
+--copy data to table
+COPY INTO PAYMENTS
+FROM @ECOMMERCE_STAGE/payments.csv
+FILE_FORMAT = (FORMAT_NAME = CSV_FORMAT);
+
+SELECT * FROM CUSTOMERS;
+SELECT * FROM PAYMENTS;
+SELECT * FROM ORDERS;
+SELECT * FROM CARTS;
+SELECT * FROM PRODUCTS;
+
+--check duplicate
+SELECT orderId, COUNT(*)
+FROM ORDERS
+GROUP BY orderId
+HAVING COUNT(*) > 1;
+
+--product rating between 1-5
+SELECT *
+FROM PRODUCTS
+WHERE rating < 1 OR rating > 5;
+
+
+SELECT o.orderId,
+       o.orderAmount,
+       p.paymentAmount
+FROM ORDERS o
+JOIN PAYMENTS p
+ON o.orderId = p.orderId
+WHERE o.orderAmount != p.paymentAmount;
+
+
+--
+CREATE OR REPLACE TABLE DIM_CUSTOMER AS
+SELECT
+    customerId,
+    customerName,
+    city,
+    email
+FROM CUSTOMERS;
+
+CREATE OR REPLACE TABLE DIM_PRODUCT AS
+SELECT
+    productId,
+    productName,
+    category,
+    price,
+    stockQuantity,
+    rating
+FROM PRODUCTS;
+
+CREATE OR REPLACE TABLE DIM_PAYMENT AS
+SELECT
+    paymentId,
+    orderId,
+    paymentMethod,
+    paymentStatus,
+    paymentAmount
+FROM PAYMENTS;
+
+CREATE OR REPLACE TABLE FACT_ORDERS AS
+SELECT
+    o.orderId,
+    o.customerId,
+    p.paymentId,
+    o.orderAmount,
+    o.orderDate,
+    o.orderStatus,
+    p.paymentMethod,
+    p.paymentStatus
+FROM ORDERS o
+JOIN PAYMENTS p
+ON o.orderId = p.orderId;
+
+
+SHOW TABLES;
+
+SELECT * FROM FACT_ORDERS;
+
+
+---join query for Customer Orders Analysis
+SELECT
+    c.customerName,
+    c.city,
+    f.orderId,
+    f.orderAmount,
+    f.orderStatus
+FROM FACT_ORDERS f
+JOIN DIM_CUSTOMER c
+ON f.customerId = c.customerId;
+
+--Total Revenue
+SELECT
+    SUM(orderAmount) AS total_revenue
+FROM FACT_ORDERS;
+
+--Average Order Value
+SELECT
+    AVG(orderAmount) AS avg_order_value
+FROM FACT_ORDERS;
+
+--Product Category Performance
+SELECT
+    dp.category,
+    COUNT(f.orderId) AS total_orders,
+    SUM(f.orderAmount) AS total_sales
+FROM FACT_ORDERS f
+JOIN DIM_PRODUCT dp
+ON dp.productId = dp.productId
+GROUP BY dp.category
+ORDER BY total_sales DESC;
+
+
+SELECT
+    customerId,
+    SUM(orderAmount) AS total_spent
+FROM FACT_ORDERS
+GROUP BY customerId
+ORDER BY total_spent DESC
+LIMIT 10;
+
+SELECT
+    customerId,
+    COUNT(*) AS abandoned_count
+FROM CARTS
+WHERE status = 'Abandoned'
+GROUP BY customerId
+ORDER BY abandoned_count DESC;
+
+SELECT
+    paymentMethod,
+    COUNT(*) AS total_transactions,
+    SUM(paymentAmount) AS revenue
+FROM DIM_PAYMENT
+WHERE paymentStatus = 'Success'
+GROUP BY paymentMethod;
+
+SELECT
+    customerId,
+    MAX(orderDate) AS last_order_date
+FROM FACT_ORDERS
+GROUP BY customerId
+HAVING MAX(orderDate) < DATEADD(MONTH, -6, CURRENT_DATE);
+
+--monthly sales trend
+SELECT
+    MONTH(orderDate) AS month,
+    SUM(orderAmount) AS monthly_sales
+FROM FACT_ORDERS
+GROUP BY MONTH(orderDate)
+ORDER BY month;
+
+--view creation
+CREATE OR REPLACE VIEW SALES_SUMMARY_VIEW AS
+SELECT
+    MONTH(orderDate) AS month,
+    SUM(orderAmount) AS total_sales
+FROM FACT_ORDERS
+GROUP BY MONTH(orderDate);
+
+CREATE OR REPLACE VIEW CUSTOMER_RETENTION_VIEW AS
+SELECT
+    customerId,
+    COUNT(orderId) AS total_orders
+FROM FACT_ORDERS
+GROUP BY customerId;
+
+CREATE OR REPLACE VIEW PRODUCT_SALES_MV AS
+SELECT
+    customerId,
+    SUM(orderAmount) AS total_sales
+FROM FACT_ORDERS
+GROUP BY customerId;
+
+
+CREATE OR REPLACE STREAM ORDERS_STREAM
+ON TABLE FACT_ORDERS;
+
+--task
+CREATE OR REPLACE TASK DAILY_SALES_TASK
+WAREHOUSE = ECOMMERCE_WH
+SCHEDULE = 'USING CRON 0 0 * * * UTC'
+AS
+INSERT INTO SALES_AUDIT
+SELECT 
+    CURRENT_DATE,
+    SUM(orderAmount)
+FROM FACT_ORDERS;
+
+

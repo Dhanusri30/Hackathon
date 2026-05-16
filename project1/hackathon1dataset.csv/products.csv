@@ -1,0 +1,321 @@
+productId,productName,category,price,stockQuantity,rating
+PROD0001,Laptop Model 1,Electronics,53769,428,4.2
+PROD0002,Laptop Model 2,Electronics,15042,50,3.3
+PROD0003,Laptop Model 3,Electronics,86232,243,3.1
+PROD0004,Laptop Model 4,Electronics,20665,272,1.5
+PROD0005,Laptop Model 5,Electronics,28238,143,4.9
+PROD0006,Laptop Model 6,Electronics,32544,485,1.8
+PROD0007,Laptop Model 7,Electronics,53407,494,1.1
+PROD0008,Laptop Model 8,Electronics,54530,355,2.3
+PROD0009,Laptop Model 9,Electronics,4425,41,4.7
+PROD0010,Laptop Model 10,Electronics,32813,394,4.5
+PROD0011,Mobile Model 1,Electronics,57603,377,2.2
+PROD0012,Mobile Model 2,Electronics,24869,175,1.5
+PROD0013,Mobile Model 3,Electronics,88442,349,4.3
+PROD0014,Mobile Model 4,Electronics,28288,283,1.1
+PROD0015,Mobile Model 5,Electronics,47886,422,1.6
+PROD0016,Mobile Model 6,Electronics,29982,232,1.9
+PROD0017,Mobile Model 7,Electronics,87324,491,2.7
+PROD0018,Mobile Model 8,Electronics,73963,116,2.6
+PROD0019,Mobile Model 9,Electronics,65634,464,1.2
+PROD0020,Mobile Model 10,Electronics,18748,263,3.9
+PROD0021,Tablet Model 1,Electronics,14503,84,1.5
+PROD0022,Tablet Model 2,Electronics,46753,302,3.5
+PROD0023,Tablet Model 3,Electronics,58831,286,2.4
+PROD0024,Tablet Model 4,Electronics,48051,129,2.6
+PROD0025,Tablet Model 5,Electronics,6691,74,3.0
+PROD0026,Tablet Model 6,Electronics,12933,323,3.7
+PROD0027,Tablet Model 7,Electronics,11348,419,3.7
+PROD0028,Tablet Model 8,Electronics,50868,112,2.7
+PROD0029,Tablet Model 9,Electronics,62780,91,4.4
+PROD0030,Tablet Model 10,Electronics,1196,103,4.2
+PROD0031,Headphones Model 1,Electronics,11812,189,1.1
+PROD0032,Headphones Model 2,Electronics,19690,132,2.8
+PROD0033,Headphones Model 3,Electronics,26822,358,2.6
+PROD0034,Headphones Model 4,Electronics,7888,97,1.5
+PROD0035,Headphones Model 5,Electronics,12334,88,3.7
+PROD0036,Headphones Model 6,Electronics,47546,245,4.8
+PROD0037,Headphones Model 7,Electronics,27546,438,2.0
+PROD0038,Headphones Model 8,Electronics,57031,194,3.7
+PROD0039,Headphones Model 9,Electronics,12218,365,1.0
+PROD0040,Headphones Model 10,Electronics,43410,362,2.6
+PROD0041,Keyboard Model 1,Electronics,30502,437,1.2
+PROD0042,Keyboard Model 2,Electronics,72611,53,1.4
+PROD0043,Keyboard Model 3,Electronics,33225,167,1.9
+PROD0044,Keyboard Model 4,Electronics,73551,425,1.0
+PROD0045,Keyboard Model 5,Electronics,79758,478,4.1
+PROD0046,Keyboard Model 6,Electronics,71689,154,4.7
+PROD0047,Keyboard Model 7,Electronics,73268,208,2.5
+PROD0048,Keyboard Model 8,Electronics,17572,453,2.7
+PROD0049,Keyboard Model 9,Electronics,4854,328,2.2
+PROD0050,Keyboard Model 10,Electronics,41587,373,4.4
+PROD0051,Mouse Model 1,Electronics,46446,279,4.0
+PROD0052,Mouse Model 2,Electronics,85251,170,1.3
+PROD0053,Mouse Model 3,Electronics,24573,332,2.3
+PROD0054,Mouse Model 4,Electronics,14212,395,3.4
+PROD0055,Mouse Model 5,Electronics,70498,121,2.6
+PROD0056,Mouse Model 6,Electronics,89416,56,1.8
+PROD0057,Mouse Model 7,Electronics,47458,238,4.1
+PROD0058,Mouse Model 8,Electronics,37632,354,4.6
+PROD0059,Mouse Model 9,Electronics,71891,103,2.5
+PROD0060,Mouse Model 10,Electronics,34626,393,1.1
+PROD0061,T-Shirt Model 1,Fashion,82470,364,1.6
+PROD0062,T-Shirt Model 2,Fashion,25754,207,1.7
+PROD0063,T-Shirt Model 3,Fashion,18375,385,3.4
+PROD0064,T-Shirt Model 4,Fashion,35948,82,4.6
+PROD0065,T-Shirt Model 5,Fashion,10145,204,1.2
+PROD0066,T-Shirt Model 6,Fashion,33903,204,1.5
+PROD0067,T-Shirt Model 7,Fashion,54337,67,3.5
+PROD0068,T-Shirt Model 8,Fashion,68581,425,3.2
+PROD0069,T-Shirt Model 9,Fashion,16147,361,3.1
+PROD0070,T-Shirt Model 10,Fashion,43726,166,4.2
+PROD0071,Jeans Model 1,Fashion,84122,463,4.0
+PROD0072,Jeans Model 2,Fashion,86738,177,2.8
+PROD0073,Jeans Model 3,Fashion,31298,22,1.4
+PROD0074,Jeans Model 4,Fashion,15343,337,1.4
+PROD0075,Jeans Model 5,Fashion,58295,448,2.6
+PROD0076,Jeans Model 6,Fashion,47524,365,1.7
+PROD0077,Jeans Model 7,Fashion,17841,218,1.0
+PROD0078,Jeans Model 8,Fashion,27980,142,4.7
+PROD0079,Jeans Model 9,Fashion,55184,86,4.2
+PROD0080,Jeans Model 10,Fashion,11491,109,3.1
+PROD0081,Shoes Model 1,Fashion,55720,106,4.1
+PROD0082,Shoes Model 2,Fashion,51635,443,2.2
+PROD0083,Shoes Model 3,Fashion,3623,82,4.2
+PROD0084,Shoes Model 4,Fashion,52101,156,3.3
+PROD0085,Shoes Model 5,Fashion,84138,365,3.2
+PROD0086,Shoes Model 6,Fashion,25140,468,2.2
+PROD0087,Shoes Model 7,Fashion,78808,300,4.1
+PROD0088,Shoes Model 8,Fashion,44830,31,3.7
+PROD0089,Shoes Model 9,Fashion,40885,165,4.5
+PROD0090,Shoes Model 10,Fashion,26709,238,1.8
+PROD0091,Watch Model 1,Fashion,6393,236,1.3
+PROD0092,Watch Model 2,Fashion,20679,107,3.7
+PROD0093,Watch Model 3,Fashion,72573,133,4.6
+PROD0094,Watch Model 4,Fashion,8722,249,3.3
+PROD0095,Watch Model 5,Fashion,25380,225,3.3
+PROD0096,Watch Model 6,Fashion,57388,384,3.1
+PROD0097,Watch Model 7,Fashion,48358,58,4.8
+PROD0098,Watch Model 8,Fashion,28836,65,2.8
+PROD0099,Watch Model 9,Fashion,70614,494,2.2
+PROD0100,Watch Model 10,Fashion,4594,126,3.7
+PROD0101,Jacket Model 1,Fashion,20971,457,3.6
+PROD0102,Jacket Model 2,Fashion,13425,385,1.2
+PROD0103,Jacket Model 3,Fashion,54473,428,3.9
+PROD0104,Jacket Model 4,Fashion,62431,335,2.5
+PROD0105,Jacket Model 5,Fashion,87257,113,3.6
+PROD0106,Jacket Model 6,Fashion,53545,239,3.6
+PROD0107,Jacket Model 7,Fashion,14122,64,1.2
+PROD0108,Jacket Model 8,Fashion,20453,356,4.2
+PROD0109,Jacket Model 9,Fashion,18317,420,3.8
+PROD0110,Jacket Model 10,Fashion,77010,174,2.5
+PROD0111,Kurti Model 1,Fashion,55655,381,2.1
+PROD0112,Kurti Model 2,Fashion,54367,452,1.7
+PROD0113,Kurti Model 3,Fashion,69855,452,3.6
+PROD0114,Kurti Model 4,Fashion,72555,66,5.0
+PROD0115,Kurti Model 5,Fashion,811,475,3.3
+PROD0116,Kurti Model 6,Fashion,19377,286,4.0
+PROD0117,Kurti Model 7,Fashion,87513,327,1.4
+PROD0118,Kurti Model 8,Fashion,86384,146,3.5
+PROD0119,Kurti Model 9,Fashion,72750,265,1.1
+PROD0120,Kurti Model 10,Fashion,39331,433,4.0
+PROD0121,Chair Model 1,Home,49452,351,4.0
+PROD0122,Chair Model 2,Home,71082,410,3.3
+PROD0123,Chair Model 3,Home,77373,353,4.1
+PROD0124,Chair Model 4,Home,44884,121,1.7
+PROD0125,Chair Model 5,Home,49638,46,3.3
+PROD0126,Chair Model 6,Home,64834,430,2.5
+PROD0127,Chair Model 7,Home,55730,359,1.7
+PROD0128,Chair Model 8,Home,14226,356,3.5
+PROD0129,Chair Model 9,Home,30846,313,2.5
+PROD0130,Chair Model 10,Home,18299,279,3.7
+PROD0131,Table Model 1,Home,13532,410,4.7
+PROD0132,Table Model 2,Home,69402,407,1.9
+PROD0133,Table Model 3,Home,82699,427,3.1
+PROD0134,Table Model 4,Home,44441,181,4.8
+PROD0135,Table Model 5,Home,83288,452,2.7
+PROD0136,Table Model 6,Home,85512,156,2.4
+PROD0137,Table Model 7,Home,63531,110,1.9
+PROD0138,Table Model 8,Home,7412,373,3.1
+PROD0139,Table Model 9,Home,19336,208,4.7
+PROD0140,Table Model 10,Home,18889,95,4.2
+PROD0141,Lamp Model 1,Home,22420,370,3.7
+PROD0142,Lamp Model 2,Home,23939,414,3.2
+PROD0143,Lamp Model 3,Home,33140,280,4.8
+PROD0144,Lamp Model 4,Home,24439,415,4.9
+PROD0145,Lamp Model 5,Home,66053,362,1.0
+PROD0146,Lamp Model 6,Home,20916,161,2.4
+PROD0147,Lamp Model 7,Home,89196,278,3.6
+PROD0148,Lamp Model 8,Home,29965,54,2.7
+PROD0149,Lamp Model 9,Home,62415,222,2.3
+PROD0150,Lamp Model 10,Home,84106,239,4.5
+PROD0151,Vacuum Cleaner Model 1,Home,12067,187,2.8
+PROD0152,Vacuum Cleaner Model 2,Home,2396,77,1.2
+PROD0153,Vacuum Cleaner Model 3,Home,46726,206,2.3
+PROD0154,Vacuum Cleaner Model 4,Home,31736,378,3.2
+PROD0155,Vacuum Cleaner Model 5,Home,88759,491,3.2
+PROD0156,Vacuum Cleaner Model 6,Home,77648,375,2.4
+PROD0157,Vacuum Cleaner Model 7,Home,31113,36,1.7
+PROD0158,Vacuum Cleaner Model 8,Home,86138,249,1.8
+PROD0159,Vacuum Cleaner Model 9,Home,89258,448,2.9
+PROD0160,Vacuum Cleaner Model 10,Home,84301,449,1.1
+PROD0161,Mixer Model 1,Home,85569,495,1.5
+PROD0162,Mixer Model 2,Home,47221,298,2.2
+PROD0163,Mixer Model 3,Home,9870,197,1.8
+PROD0164,Mixer Model 4,Home,6648,80,3.2
+PROD0165,Mixer Model 5,Home,68276,25,3.4
+PROD0166,Mixer Model 6,Home,68056,235,2.6
+PROD0167,Mixer Model 7,Home,65977,52,4.2
+PROD0168,Mixer Model 8,Home,24545,198,1.9
+PROD0169,Mixer Model 9,Home,54855,397,3.0
+PROD0170,Mixer Model 10,Home,52393,57,2.4
+PROD0171,Sofa Model 1,Home,49726,72,1.8
+PROD0172,Sofa Model 2,Home,12249,374,1.5
+PROD0173,Sofa Model 3,Home,23426,117,1.3
+PROD0174,Sofa Model 4,Home,9071,236,4.3
+PROD0175,Sofa Model 5,Home,86305,491,2.8
+PROD0176,Sofa Model 6,Home,57748,249,3.9
+PROD0177,Sofa Model 7,Home,54844,46,1.4
+PROD0178,Sofa Model 8,Home,39706,279,2.6
+PROD0179,Sofa Model 9,Home,44059,208,2.4
+PROD0180,Sofa Model 10,Home,44161,330,1.7
+PROD0181,Perfume Model 1,Beauty,4034,247,2.6
+PROD0182,Perfume Model 2,Beauty,42620,36,4.3
+PROD0183,Perfume Model 3,Beauty,38118,181,3.8
+PROD0184,Perfume Model 4,Beauty,20384,183,3.4
+PROD0185,Perfume Model 5,Beauty,47777,135,3.1
+PROD0186,Perfume Model 6,Beauty,5016,335,2.9
+PROD0187,Perfume Model 7,Beauty,20910,126,2.3
+PROD0188,Perfume Model 8,Beauty,62872,305,1.9
+PROD0189,Perfume Model 9,Beauty,41414,486,4.1
+PROD0190,Perfume Model 10,Beauty,26306,257,2.9
+PROD0191,Lipstick Model 1,Beauty,43861,263,3.5
+PROD0192,Lipstick Model 2,Beauty,61218,433,4.6
+PROD0193,Lipstick Model 3,Beauty,57694,388,4.7
+PROD0194,Lipstick Model 4,Beauty,10897,353,2.6
+PROD0195,Lipstick Model 5,Beauty,61577,70,4.6
+PROD0196,Lipstick Model 6,Beauty,80535,452,2.3
+PROD0197,Lipstick Model 7,Beauty,74716,308,3.5
+PROD0198,Lipstick Model 8,Beauty,17449,139,4.1
+PROD0199,Lipstick Model 9,Beauty,21604,376,2.7
+PROD0200,Lipstick Model 10,Beauty,67246,247,3.7
+PROD0201,Cream Model 1,Beauty,36244,330,1.9
+PROD0202,Cream Model 2,Beauty,38585,109,4.6
+PROD0203,Cream Model 3,Beauty,31622,484,3.8
+PROD0204,Cream Model 4,Beauty,11365,318,2.5
+PROD0205,Cream Model 5,Beauty,8780,208,2.9
+PROD0206,Cream Model 6,Beauty,83425,499,1.5
+PROD0207,Cream Model 7,Beauty,22551,196,3.8
+PROD0208,Cream Model 8,Beauty,17323,91,4.9
+PROD0209,Cream Model 9,Beauty,40386,232,1.6
+PROD0210,Cream Model 10,Beauty,60030,157,3.5
+PROD0211,Face Wash Model 1,Beauty,80880,438,1.8
+PROD0212,Face Wash Model 2,Beauty,25570,321,3.4
+PROD0213,Face Wash Model 3,Beauty,41013,495,4.7
+PROD0214,Face Wash Model 4,Beauty,25640,332,2.8
+PROD0215,Face Wash Model 5,Beauty,24211,101,4.1
+PROD0216,Face Wash Model 6,Beauty,82111,360,4.2
+PROD0217,Face Wash Model 7,Beauty,43201,40,1.4
+PROD0218,Face Wash Model 8,Beauty,5911,197,1.9
+PROD0219,Face Wash Model 9,Beauty,23405,487,2.8
+PROD0220,Face Wash Model 10,Beauty,23049,68,4.9
+PROD0221,Shampoo Model 1,Beauty,69205,45,3.4
+PROD0222,Shampoo Model 2,Beauty,31570,355,1.4
+PROD0223,Shampoo Model 3,Beauty,20917,141,3.7
+PROD0224,Shampoo Model 4,Beauty,22890,250,4.1
+PROD0225,Shampoo Model 5,Beauty,76770,208,4.0
+PROD0226,Shampoo Model 6,Beauty,3455,335,2.9
+PROD0227,Shampoo Model 7,Beauty,57280,241,3.9
+PROD0228,Shampoo Model 8,Beauty,21435,488,3.3
+PROD0229,Shampoo Model 9,Beauty,25723,137,2.2
+PROD0230,Shampoo Model 10,Beauty,88583,424,2.8
+PROD0231,Cricket Bat Model 1,Sports,19670,367,3.4
+PROD0232,Cricket Bat Model 2,Sports,26365,101,3.1
+PROD0233,Cricket Bat Model 3,Sports,30960,275,4.6
+PROD0234,Cricket Bat Model 4,Sports,16058,68,2.2
+PROD0235,Cricket Bat Model 5,Sports,23728,378,1.1
+PROD0236,Cricket Bat Model 6,Sports,82688,494,3.7
+PROD0237,Cricket Bat Model 7,Sports,30817,302,3.6
+PROD0238,Cricket Bat Model 8,Sports,30874,425,3.5
+PROD0239,Cricket Bat Model 9,Sports,10723,424,2.1
+PROD0240,Cricket Bat Model 10,Sports,74118,172,2.1
+PROD0241,Football Model 1,Sports,20353,336,1.8
+PROD0242,Football Model 2,Sports,25421,24,3.6
+PROD0243,Football Model 3,Sports,12365,229,3.1
+PROD0244,Football Model 4,Sports,64499,56,1.7
+PROD0245,Football Model 5,Sports,42862,278,1.3
+PROD0246,Football Model 6,Sports,71873,178,1.4
+PROD0247,Football Model 7,Sports,59598,346,1.1
+PROD0248,Football Model 8,Sports,35242,191,1.5
+PROD0249,Football Model 9,Sports,61811,455,2.2
+PROD0250,Football Model 10,Sports,65388,265,5.0
+PROD0251,Badminton Racket Model 1,Sports,49356,455,1.5
+PROD0252,Badminton Racket Model 2,Sports,47477,493,3.8
+PROD0253,Badminton Racket Model 3,Sports,35548,313,3.1
+PROD0254,Badminton Racket Model 4,Sports,14065,24,3.6
+PROD0255,Badminton Racket Model 5,Sports,45949,211,4.3
+PROD0256,Badminton Racket Model 6,Sports,59146,218,1.6
+PROD0257,Badminton Racket Model 7,Sports,31993,111,3.6
+PROD0258,Badminton Racket Model 8,Sports,44060,125,3.9
+PROD0259,Badminton Racket Model 9,Sports,19327,437,4.1
+PROD0260,Badminton Racket Model 10,Sports,72380,144,3.9
+PROD0261,Gym Gloves Model 1,Sports,56639,210,2.5
+PROD0262,Gym Gloves Model 2,Sports,34365,313,2.5
+PROD0263,Gym Gloves Model 3,Sports,52338,293,3.8
+PROD0264,Gym Gloves Model 4,Sports,85999,22,3.8
+PROD0265,Gym Gloves Model 5,Sports,30772,263,1.9
+PROD0266,Gym Gloves Model 6,Sports,78855,137,1.6
+PROD0267,Gym Gloves Model 7,Sports,79021,196,2.8
+PROD0268,Gym Gloves Model 8,Sports,80656,184,4.9
+PROD0269,Gym Gloves Model 9,Sports,990,354,2.9
+PROD0270,Gym Gloves Model 10,Sports,60024,362,1.2
+PROD0271,Accessory 271,Electronics,34515,88,4.2
+PROD0272,Accessory 272,Fashion,64925,113,3.7
+PROD0273,Accessory 273,Fashion,32213,291,1.5
+PROD0274,Accessory 274,Home,53100,300,2.9
+PROD0275,Accessory 275,Beauty,74330,234,2.0
+PROD0276,Accessory 276,Home,18210,58,1.9
+PROD0277,Accessory 277,Beauty,85588,174,4.6
+PROD0278,Accessory 278,Home,22512,233,2.1
+PROD0279,Accessory 279,Beauty,71732,400,2.9
+PROD0280,Accessory 280,Electronics,7758,142,1.6
+PROD0281,Accessory 281,Beauty,30524,72,3.1
+PROD0282,Accessory 282,Electronics,81918,449,3.5
+PROD0283,Accessory 283,Home,17704,118,1.9
+PROD0284,Accessory 284,Electronics,9989,281,3.2
+PROD0285,Accessory 285,Beauty,70954,340,3.0
+PROD0286,Accessory 286,Fashion,43005,429,2.6
+PROD0287,Accessory 287,Fashion,68182,338,1.9
+PROD0288,Accessory 288,Fashion,5075,359,3.7
+PROD0289,Accessory 289,Fashion,82592,462,2.2
+PROD0290,Accessory 290,Beauty,38109,90,3.2
+PROD0291,Accessory 291,Beauty,42541,84,2.0
+PROD0292,Accessory 292,Electronics,49274,344,1.9
+PROD0293,Accessory 293,Home,14440,335,2.8
+PROD0294,Accessory 294,Electronics,3210,209,3.5
+PROD0295,Accessory 295,Sports,5993,351,3.5
+PROD0296,Accessory 296,Home,86447,74,1.7
+PROD0297,Accessory 297,Fashion,40233,348,2.6
+PROD0298,Accessory 298,Beauty,77609,340,2.2
+PROD0299,Accessory 299,Sports,43828,164,4.7
+PROD0300,Accessory 300,Sports,89130,150,4.6
+PROD0301,Accessory 301,Beauty,48879,280,3.3
+PROD0302,Accessory 302,Fashion,60434,274,3.1
+PROD0303,Accessory 303,Fashion,19410,347,2.7
+PROD0304,Accessory 304,Electronics,87872,204,2.6
+PROD0305,Accessory 305,Beauty,84918,128,1.8
+PROD0306,Accessory 306,Electronics,27961,353,1.9
+PROD0307,Accessory 307,Sports,17142,154,2.0
+PROD0308,Accessory 308,Fashion,76818,283,2.5
+PROD0309,Accessory 309,Fashion,1218,52,4.0
+PROD0310,Accessory 310,Sports,79935,480,1.9
+PROD0311,Accessory 311,Fashion,32857,47,4.5
+PROD0312,Accessory 312,Home,44733,124,3.7
+PROD0313,Accessory 313,Beauty,74209,485,1.3
+PROD0314,Accessory 314,Home,85506,416,2.5
+PROD0315,Accessory 315,Fashion,76009,236,1.7
+PROD0316,Accessory 316,Fashion,47393,294,3.9
+PROD0317,Accessory 317,Sports,89805,39,1.7
+PROD0318,Accessory 318,Beauty,84279,194,4.1
+PROD0319,Accessory 319,Electronics,2917,274,1.1
+PROD0320,Accessory 320,Electronics,53114,52,1.7
